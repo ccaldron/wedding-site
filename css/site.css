@@ -246,3 +246,7 @@ section[id]{scroll-margin-top:3.2rem}
   .cabins{grid-template-columns:1fr}
   .zelle{grid-column:1/-1;justify-items:start;text-align:left}
 }
+
+/* registry: no registry, Zelle for anyone who wants to give extra */
+.callout.gift{margin-top:0;grid-template-columns:1fr}
+@media (min-width:821px){.callout.gift{grid-template-columns:1fr auto}}
