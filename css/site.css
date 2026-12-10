@@ -250,3 +250,6 @@ section[id]{scroll-margin-top:3.2rem}
 /* registry: no registry, Zelle for anyone who wants to give extra */
 .callout.gift{margin-top:0;grid-template-columns:1fr}
 @media (min-width:821px){.callout.gift{grid-template-columns:1fr auto}}
+
+/* rsvp footnote */
+.footnote{margin-top:1.2rem;font-size:.85rem;font-style:italic;color:#d8e3d2}
