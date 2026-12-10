@@ -23,13 +23,13 @@ Live since 2026-11-24. The striped yellow notes on the page are the unfinished i
 ## Edit the content
 
 1. Open `index.html` in any text editor (Notepad works; VS Code is nicer).
-2. Each part of the page starts with a line like `<section id="schedule" ...>`. The ids are `welcome`, `story`, `party`, `schedule`, `location`, `lodging`, `travel`, `pack`, `faq`, `registry` and `rsvp`. Search for the words you want to change and type over them.
+2. Each part of the page starts with a line like `<section id="schedule" ...>`. The ids are `welcome`, `schedule`, `location`, `lodging`, `travel`, `pack`, `faq`, `registry` and `rsvp`. Search for the words you want to change and type over them.
 3. Keep the `<tags>` around the words as they are. Only change the text between them.
 4. Save, preview (below), then publish (below).
 
 Common edits:
 
-- **Schedule.** Each line is `<li><time>5:00 PM</time><span>Dinner</span></li>`. Copy a line to add one, delete a line to remove one. When the schedule is final, delete `<span class="draft">Draft</span>` and reword the sentence before it.
+- **Schedule.** Each line is `<li><time>5:00 PM</time><span>Dinner</span></li>`. Copy a line to add one, delete a line to remove one.
 - **FAQ.** Each question is one `<details>` line: the question sits in `<summary>`, the answer in `<p>`.
 - **Photo.** Replace `images/christian-and-allie.jpg` with a new photo of the same name. A photo about 1200 pixels wide looks sharp without being slow.
 - **Dates and countdown.** The date appears in the hero, the footer and the hero artwork in `index.html`. The countdown date is `new Date(2027, 2, 26)` in `js/site.js` (months count from 0, so 2 is March).
