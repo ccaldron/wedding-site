@@ -14,7 +14,7 @@ Live since 2026-11-24. The striped yellow notes on the page are the unfinished i
 | `index.html` | All the words on the site. This is the file you edit most. |
 | `css/site.css` | Colors, fonts and layout. |
 | `js/site.js` | The countdown and the RSVP form. The RSVP address is set at the top. |
-| `images/` | The photo of you two and the browser-tab icon. |
+| `images/` | The photo of you two, the two guest cabin photos (from Camp Way's wedding guide), the Zelle payment code and the browser-tab icon. |
 | `camp-packing-checklist.pdf` | The printable packing list linked from "What to pack". |
 | `rsvp-backend/Code.gs` | The small script that lives in your Google Sheet and receives RSVPs. A copy for reference. |
 | `CNAME` | Tells GitHub the site's address is `wedding.caldrooten.com`. Don't delete it. |
