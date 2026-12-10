@@ -2,7 +2,7 @@
 
 The website at **https://wedding.caldrooten.com**. It is one page of plain HTML, hosted free on GitHub Pages from https://github.com/ccaldron/wedding-site. No build step, no framework.
 
-Live since 2026-11-24. The striped yellow notes on the page are the unfinished items from the mockup, left visible on purpose until the real answers are in (see "Unfinished items" below).
+Live since 2026-11-24. The mockup's unfinished items were all filled in or removed by 2026-12-09, so no striped yellow notes should be on the page (see "Unfinished items" below for how they work if you add one).
 
 > This repository is public. Anything saved here can be read by anyone.
 > Never put RSVP answers, guest lists, passwords or keys in this folder.
