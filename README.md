@@ -75,7 +75,7 @@ The form on the page sends each RSVP to a small script attached to a Google Shee
 
 ### Read and export the RSVPs
 
-- Open the Google Sheet. Each RSVP is a row: time received, names, attending, number in party, T-shirt sizes, dietary restrictions, sleeping pad, help with bedding.
+- Open the Google Sheet. Each RSVP is a row: time received, names, attending, number in party, T-shirt sizes, dietary restrictions, sleeping pad, help with bedding. The form stopped asking the last two on 2026-12-09, so newer rows just show "No" in those columns.
 - To export: **File → Download → Comma-separated values (.csv)** or **Microsoft Excel (.xlsx)**.
 - To let Allie (or anyone else) see it: the **Share** button in the sheet.
 - To get an email for each new RSVP: **Tools → Notification settings → Edit notifications**.

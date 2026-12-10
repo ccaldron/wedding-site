@@ -67,8 +67,6 @@
     data.set('party_size', String(partySize));
     data.set('shirt_sizes', form.elements.shirt_sizes.value.trim());
     data.set('dietary', form.elements.dietary.value.trim());
-    data.set('sleeping_pad', form.elements.sleeping_pad.value);
-    data.set('bedding_help', form.elements.bedding_help.value);
     // Spam checks: the hidden field must be empty, and people take more than a few seconds.
     data.set('website', form.elements.website.value);
     data.set('seconds_on_page', String(Math.round((Date.now() - loadedAt) / 1000)));
