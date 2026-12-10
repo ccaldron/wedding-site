@@ -253,3 +253,12 @@ section[id]{scroll-margin-top:3.2rem}
 
 /* rsvp footnote */
 .footnote{margin-top:1.2rem;font-size:.85rem;font-style:italic;color:#d8e3d2}
+
+/* lodging: three price tiers */
+.prices{display:grid;gap:1rem}
+.callout .price.sm{font-size:2rem}
+@media (max-width:480px){
+  .prices{gap:.5rem}
+  .callout .price{display:flex;align-items:baseline;gap:.7rem}
+  .callout .price small{margin-top:0}
+}
